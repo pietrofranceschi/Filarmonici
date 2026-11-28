@@ -16,10 +16,12 @@ title = "Concerto di Natale a Bolognano"
 
 * *W.A. Mozart* - Laudate Dominum
 * *W.A. Mozart* - Ave verum corpus
-* *G. Puccini*, *A. Catalani* - Arie d'opera
-* *G. Fauré* - Pastorale da "Masques et Bergamasques"
+* *G. Fauré* - Masques et Bergamasques, Pastorale
+* *A. Catalani* - "Ebben? Ne andrò lontana" da La Wally
+* *W.A. Mozart* - Ouverture da Don Giovanni
 * *E. Elgar* - Nimrod dalle "Enigma Variations"
-* *A. Adam*, *I. Berlin*, *F.X. Gruber* - Brani della tradizione natalizia
+* *G. Puccini* - "O mio babbino caro" da Gianni Schicchi
+* Canti natalizi (trad.): Veni Emmanuel, Holy Night, White Christmas, God Rest Ye Merry Gentlemen, Stille Nacht
 
 ---
 
@@ -32,3 +34,21 @@ Organizzato dal Gruppo Concerti di Bolognano, nella rassegna "Musiche per il Nat
 * Soprano: Rosanna Lo Greco
 
 Direttore: *Alessandro Arnoldo*
+
+---
+
+**Programma di sala**
+
+<center>
+
+{{< figure src="/images/natale_bolognano_2022_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2022_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2022_programma_3.jpg" width="500px">}}
+
+</center>

@@ -41,3 +41,21 @@ Direttori: *Alessandro Arnoldo*, *Manuel Martinez Alvarez-Nava*
 
 {{< figure src="/images/Natale2018_lasino_programma_2.jpg" width="700px">}}
 </center>
+
+---
+
+**Programma di sala di Bolognano**
+
+<center>
+
+{{< figure src="/images/natale_bolognano_2018_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2018_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2018_programma_3.jpg" width="500px">}}
+
+</center>

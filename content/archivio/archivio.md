@@ -42,6 +42,7 @@ title = "Concerti"
 ## 2022
 
 * [Concerto di Natale a Bolognano]({{< ref "../2022/natale_bolognano.md" >}})
+* [Mozart - Don Giovanni in forma di concerto (Mogliano Veneto)]({{< ref "../2022/don_giovanni_mogliano.md" >}})
 * [Verdi - La Traviata in forma di concerto]({{< ref "../2022/traviata.md" >}})
 * [Spagna ed Austria allo specchio]({{< ref "../2022/spagna_austria.md" >}})
 
@@ -135,6 +136,7 @@ title = "Concerti"
 * [In viaggio con Mozart - Requiem]({{< ref "../2013/requiem_in_viaggio_con_mozart.md" >}})
 * [Concerto di San Lorenzo]({{< ref "../2013/concerto_san_lorenzo_piuro.md" >}})
 * [Suoni del Mediterraneo]({{< ref "../2013/suoni_del_mediterraneo.md" >}})
+* [Una notte di mezza estate (Mogliano Veneto)]({{< ref "../2013/mogliano_notte_mezza_estate.md" >}})
 * [Mozart e Haydn con la Mozart B&G Orchestra]({{< ref "../2013/mozart_haydn_rovereto.md" >}})
 * [Beethoven - Ouverture Egmont e Messa in do maggiore]({{< ref "../2013/beethoven_messa_in_do.md" >}})
 

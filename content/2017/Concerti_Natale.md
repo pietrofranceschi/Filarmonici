@@ -8,7 +8,7 @@ title = "Concerti di Natale"
 <center>
 
 ##### Chiesa di Bolognano d'Arco - Domenica 17 Dicembre, ore 17:00
-##### Chiesa di Calavino - Venerdì 22 Dicembre, ore 20:30
+##### Calavino, Chiesa di Santa Maria Assunta - Venerdì 22 Dicembre, ore 20:30
 ##### Chiesa di Mori - Martedì 26 Dicembre, ore 19:00
 </center>
 
@@ -18,6 +18,8 @@ title = "Concerti di Natale"
 
 * *F. Conti* - "L'Angelo e la Stella" Oratorio di Natale su testi di Giuseppe Calliari
 * *P.I. Tchaikowsky* - Concerto per violino, op.35
+
+A Calavino il coro ha eseguito anche *E. Moore* - An Irish Blessing e *E. Esenvals* - Stars
 
 ---
 
@@ -38,5 +40,27 @@ Direttore: *Alessandro Arnoldo*
 <center>
 
 {{< figure src="/images/Concerti_Natale_2017.jpeg" width="500px">}}
+
+</center>
+
+---
+
+**Programma di sala di Calavino**
+
+<center>
+
+{{< figure src="/images/natale_calavino_2017_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_calavino_2017_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_calavino_2017_programma_3.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_calavino_2017_programma_4.jpg" width="500px">}}
 
 </center>

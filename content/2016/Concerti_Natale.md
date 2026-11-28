@@ -37,7 +37,8 @@ _A. Dvorak (1841 – 1904)_
 
 ---
 
-* Soprano Solista: Barbara Balduzzi (Trento e Sardagna), Lucia Lorenzato (Bolognano d'Arco)
+* Soprani solisti (dalla locandina): Barbara Balduzzi, Lucia Lorenzato
+* A Bolognano d'Arco ha cantato Barbara Balduzzi (dal programma di sala)
 
 
 Direttore: *Alessandro Arnoldo*
@@ -47,5 +48,27 @@ Direttore: *Alessandro Arnoldo*
 <center>
 
 {{< figure src="/images/Concerti_Natale_2016.jpg" width="500px">}}
+
+</center>
+
+---
+
+**Programma di sala di Bolognano ("Due passi tra i presepi")**
+
+<center>
+
+{{< figure src="/images/natale_bolognano_2016_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2016_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2016_programma_3.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2016_programma_4.jpg" width="500px">}}
 
 </center>

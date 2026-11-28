@@ -8,6 +8,7 @@ title = "Liederalia"
 <center>
 
 ##### Trento, Sala Filarmonica - Sabato 24 Marzo, ore 20:45
+##### Rovereto, Sala Filarmonica - Domenica 25 Marzo, ore 20:45
 </center>
 
 ---
@@ -51,5 +52,15 @@ Direttore: *Sergio Lasaponara*
 ---
 
 {{< figure src="/images/2012_liederalia_programma.jpg" width="500px">}}
+
+</center>
+
+---
+
+**Rassegna stampa**
+
+<center>
+
+{{< figure src="/images/liederalia_2012_articolo.jpg" width="700px">}}
 
 </center>

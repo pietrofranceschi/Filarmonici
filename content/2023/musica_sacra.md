@@ -62,6 +62,21 @@ Maestro concertatore: *Alessandro Arnoldo*
 
 </center>
 
+
+---
+
+**Pordenone, 17 dicembre 2023 - XXXIII Festival Internazionale di Musica Sacra**
+
+<center>
+
+{{< figure src="/images/musica_sacra_2023_pordenone_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/musica_sacra_2023_pordenone_2.jpg" width="500px">}}
+
+</center>
+
 ---
 
 **Video**

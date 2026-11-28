@@ -35,6 +35,7 @@ Accanto a ogni nome, i concerti con I Filarmonici di Trento presenti nell'archiv
 * Coro "I Polifonici Vicentini" - [nov 2018]({{< ref "/2018/Beethoven_9_Soligo.md" >}})
 * Coro "Laboratorio Musicale" di Ravina - [apr 2013]({{< ref "/2013/beethoven_messa_in_do.md" >}}) · [dic 2013]({{< ref "/2013/Concerto_Natale.md" >}}) · [dic 2013]({{< ref "/2013/Concerto_Natale_Amnesty_International.md" >}}) · [mag 2014]({{< ref "/2014/concerto_sinfonico_corale.md" >}}) · [gen 2015]({{< ref "/2015/Concerto_Lirico.md" >}})
 * Coro "Monti Pallidi" - Laives - [nov 2018]({{< ref "/2018/Requiem_nei_monti.md" >}})
+* Coro "Voci del Bondone" - [gen 2015]({{< ref "/2015/Concerto_Lirico.md" >}})
 * [Coro Anzolim de la Tor - Riva del Garda](https://www.coroanzolim.it/) - [dic 2009]({{< ref "/2009/Concerti_Natale.md" >}}) · [dic 2010]({{< ref "/2010/angelo_e_la_stella_san_pietro.md" >}}) · [nov 2013]({{< ref "/2013/requiem_in_viaggio_con_mozart.md" >}})
 * Coro Città di Piazzola sul Brenta - [mar 2015]({{< ref "/2015/Requiem_Marzo.md" >}}) · [mag 2016]({{< ref "/2016/Verdi_Requiem_maggio.md" >}}) · [giu 2016]({{< ref "/2016/Verdi_Requiem_giugno.md" >}}) · [mag 2017]({{< ref "/2017/Verdi_Requiem.md" >}}) · [giu 2017]({{< ref "/2017/Beethoven_Nona.md" >}}) · [nov 2018]({{< ref "/2018/Beethoven_9_Soligo.md" >}}) · [giu 2026]({{< ref "/2026/musica_sacra.md" >}})
 * Coro da Camera "Anerio" - Trento - [dic 2010]({{< ref "/2010/angelo_e_la_stella_san_pietro.md" >}})

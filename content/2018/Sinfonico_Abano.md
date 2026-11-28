@@ -7,7 +7,7 @@ title = "concerto Sinfonico"
 
 <center>
 
-##### Abano Terme - Venerdì 22 Giugno, ore 21:00
+##### Abano Terme, Teatro Pietro d'Abano - Venerdì 22 Giugno, ore 21:00
 </center>
 
 ---
@@ -29,4 +29,26 @@ Direttore: *Andrea Albertin*
 <center>
 
 {{< figure src="/images/sinfonico_abano.jpeg" width="500px">}}
+</center>
+
+---
+
+**Programma di sala**
+
+<center>
+
+{{< figure src="/images/sinfonico_abano_2018_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/sinfonico_abano_2018_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/sinfonico_abano_2018_programma_3.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/sinfonico_abano_2018_programma_4.jpg" width="500px">}}
+
 </center>

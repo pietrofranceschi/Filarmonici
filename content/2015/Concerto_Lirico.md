@@ -42,6 +42,7 @@ title = "Concerto Lirico"
 
 * **Orchestra "I Filarmonici" di Trento**
 * **Coro del “Laboratorio Musicale” di Ravina**
+* **Coro “Voci del Bondone”** (Arco)
 * **Solisti delle "Voci all'Opera"** - _Sabrina Modena_
 
 ---
@@ -65,6 +66,33 @@ Maestro Concertatore: *Maurizio Postai*
 <center>
 
 {{< figure src="/images/lirico_2015.jpg" width="500px">}}
+
+</center>
+
+
+---
+
+**Programma di sala di Arco ("Domeniche in Musica", XX edizione - Ricordando Roberto Turrini)**
+
+<center>
+
+{{< figure src="/images/lirico_arco_2015_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/lirico_arco_2015_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/lirico_arco_2015_programma_3.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/lirico_arco_2015_programma_4.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/lirico_arco_2015_programma_5.jpg" width="500px">}}
 
 </center>
 

@@ -32,3 +32,20 @@ Direttore: *Alessandro Arnoldo*
 
 ---
 
+---
+
+**Programma di sala di Bolognano**
+
+<center>
+
+{{< figure src="/images/natale_bolognano_2019_programma_1.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2019_programma_2.jpg" width="500px">}}
+
+---
+
+{{< figure src="/images/natale_bolognano_2019_programma_3.jpg" width="500px">}}
+
+</center>
