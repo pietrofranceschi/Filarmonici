@@ -6,6 +6,7 @@ title = "Concerti"
 
 ## 2026
 
+* [Concerto di Natale a Sardagna]({{< ref "../2026/natale_sardagna.md" >}})
 * [Festival di Musica Sacra - Donizetti, Messa da Requiem]({{< ref "../2026/musica_sacra.md" >}})
 * [Beethoven in movimento]({{< ref "../2026/beethoven_in_movimento.md" >}})
 

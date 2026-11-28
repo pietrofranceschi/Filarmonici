@@ -1,5 +1,6 @@
 baseURL = "https://www.filarmonicitrento.it/"
 locale = "it"
+buildFuture = true
 title = "I Filarmonici di Trento"
 publishDir = "docs"
 relativeURLs = "False"
@@ -18,7 +19,7 @@ pluralizeListTitles = false
     DateForm = "January 2, 2006"
 
     showSubheader = true
-    showServices = false
+    showServices = true
     showRecentWorks = false
     showDownload = false
     showClients = false

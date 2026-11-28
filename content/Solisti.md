@@ -12,7 +12,7 @@ Accanto a ogni nome, i concerti con I Filarmonici di Trento presenti nell'archiv
 * Lorenzo Bernardi, _chitarra_ - [mag 2022]({{< ref "/2022/spagna_austria.md" >}})
 * Klaus Broz, _violoncello_ - [nov 2015]({{< ref "/2015/Sinfonico_Novembre.md" >}})
 * Leonardo Carrieri, _clavicembalo_ - [dic 2009]({{< ref "/2009/barocco_corelli_vivaldi.md" >}})
-* Elisa Cecchini, _violino_ - [dic 2024]({{< ref "/2024/natale_bolognano.md" >}}) · [mar 2025]({{< ref "/2025/nuovo_mondo.md" >}})
+* Elisa Cecchini, _violino_ - [dic 2024]({{< ref "/2024/natale_bolognano.md" >}}) · [mar 2025]({{< ref "/2025/nuovo_mondo.md" >}}) · [dic 2026]({{< ref "/2026/natale_sardagna.md" >}})
 * Regina Chernychko, _pianoforte_ - [apr 2013]({{< ref "/2013/mozart_haydn_rovereto.md" >}})
 * Stefano Chesini, _flauto_ - [ott 1997]({{< ref "/1997/levico.md" >}}) · [dic 1999]({{< ref "/1999/corale_calceranica.md" >}}) · [feb 2001]({{< ref "/2001/martedi_rosmini.md" >}}) · [giu 2001]({{< ref "/2001/levico_terme.md" >}}) · [dic 2009]({{< ref "/2009/Natale_Duomo.md" >}}) · [dic 2009]({{< ref "/2009/barocco_corelli_vivaldi.md" >}}) · [apr 2010]({{< ref "/2010/concerto_per_simone.md" >}}) · [dic 2010]({{< ref "/2010/Concerto_Natale.md" >}}) · [dic 2010]({{< ref "/2010/Natale_Duomo.md" >}})
 * Lorena Coser, _arpa_ - [nov 2004]({{< ref "/2004/corale_santa_elena_cadine.md" >}}) · [dic 2005]({{< ref "/2005/natale_duomo.md" >}}) · [dic 2013]({{< ref "/2013/Concerto_Natale_Amnesty_International.md" >}})

@@ -10,15 +10,15 @@
 		
 		
 		
-			<lastBuildDate>Tue, 01 Jan 2019 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.filarmonicitrento.it/service/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Concerti di Natale</title>
+				<title>Concerto di Natale - Sardagna, Sabato 19 Dicembre 2026, ore 20:30</title>
 				<link>https://www.filarmonicitrento.it/service/inevidenza/</link>
-				<pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://www.filarmonicitrento.it/service/inevidenza/</guid>
-				<description>&lt;figure&gt;&lt;img src=&#34;https://www.filarmonicitrento.it/images/Natale2018.jpg&#34; height=&#34;800px&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<description>&lt;figure&gt;&lt;a href=&#34;https://www.filarmonicitrento.it/2026/natale_sardagna/&#34;&gt;&lt;img src=&#34;https://www.filarmonicitrento.it/images/natale_sardagna_2026_locandina.jpg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Locandina del Concerto di Natale a Sardagna&#34; width=&#34;500px&#34;&gt;&lt;/a&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 	</channel>
 </rss>
