@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//I Filarmonici di Trento//filarmonicitrento.it//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:natale-bolognano-2026@filarmonicitrento.it
+DTSTAMP:20261129T120000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T173000Z
+SUMMARY:Concerto di Natale - I Filarmonici di Trento
+LOCATION:Chiesa dell'Addolorata\, Bolognano\, Arco (TN)
+DESCRIPTION:Orchestra "I Filarmonici" di Trento\, violino Elisa Cecchini\, 
+ direttore Alessandro Arnoldo. Debussy\, Dvořák\, Massenet\, Čajkovskij.
+  Ingresso libero. https://www.filarmonicitrento.it/2026/natale_sardagna/
+URL:https://www.filarmonicitrento.it/2026/natale_sardagna/
+END:VEVENT
+END:VCALENDAR

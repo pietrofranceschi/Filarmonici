@@ -11,6 +11,13 @@ title = "Concerto di Natale - Sardagna e Bolognano d'Arco"
 ##### Bolognano d'Arco, Chiesa dell'Addolorata - Sabato 26 Dicembre, ore 17:00
 </center>
 
+<center>
+
+{{< calendario label="Sardagna, 19 dicembre ore 20:30" title="Concerto di Natale - I Filarmonici di Trento" start="20261219T203000" end="20261219T220000" location="Chiesa parrocchiale, Sardagna, Trento" details="Orchestra I Filarmonici di Trento, violino Elisa Cecchini, direttore Alessandro Arnoldo. Musiche di Debussy, Dvořák, Massenet, Čajkovskij. Ingresso libero. https://www.filarmonicitrento.it/2026/natale_sardagna/" ics="/calendario/natale_sardagna_2026.ics" >}}
+{{< calendario label="Bolognano d'Arco, 26 dicembre ore 17:00" title="Concerto di Natale - I Filarmonici di Trento" start="20261226T170000" end="20261226T183000" location="Chiesa dell'Addolorata, Bolognano, Arco (TN)" details="Orchestra I Filarmonici di Trento, violino Elisa Cecchini, direttore Alessandro Arnoldo. Musiche di Debussy, Dvořák, Massenet, Čajkovskij. Ingresso libero. https://www.filarmonicitrento.it/2026/natale_sardagna/" ics="/calendario/natale_bolognano_2026.ics" >}}
+
+</center>
+
 ---
 
 **Programma**

@@ -1,0 +1,10 @@
+{{- /* Link "aggiungi al calendario" per un concerto.
+  Parametri: label (testo mostrato), title, start e end (ora locale di Trento, AAAAMMGGTHHMMSS),
+  location, details, ics (percorso del file .ics in static/) */ -}}
+{{- $q := querify "action" "TEMPLATE" "text" (.Get "title") "dates" (printf "%s/%s" (.Get "start") (.Get "end")) "ctz" "Europe/Rome" "location" (.Get "location") "details" (.Get "details") -}}
+<div class="calendario" style="margin:.3em 0">
+  <strong>{{ .Get "label" }}</strong> · aggiungi al calendario:
+  <a href="https://calendar.google.com/calendar/render?{{ $q | safeURL }}" target="_blank" rel="noopener">Google Calendar</a>
+  {{- with .Get "ics" }} · <a href="{{ . }}" download>Apple / Outlook (.ics)</a>{{ end }}
+  · <a href="https://www.google.com/maps/search/?api=1&amp;query={{ .Get "location" | urlquery }}" target="_blank" rel="noopener">mappa</a>
+</div>
