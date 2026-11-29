@@ -8,7 +8,7 @@ title = "Concerto Sinfonico"
 <center>
 
 ##### Trento - Sala della Filarmonica - Domenica 22 Novembre, ore 18:00
-##### Bolognano d'Arco - Domenica 20 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 20 Dicembre, ore 17:00
 </center>
 
 ---

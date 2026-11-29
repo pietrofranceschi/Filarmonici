@@ -7,7 +7,7 @@ title = "Concerto tra Natale e Capodanno a Bolognano"
 
 <center>
 
-##### Bolognano d'Arco, Chiesa parrocchiale - Martedì 26 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Martedì 26 Dicembre, ore 17:00
 </center>
 
 ---

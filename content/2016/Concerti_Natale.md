@@ -8,7 +8,7 @@ title = "Concerti di Natale"
 <center>
 
 ##### Trento - Basilicata di Santa Maria Maggiore - Sabato 17 Dicembre, ore 20:30
-##### Bolognano d'Arco - Chiesa Parrocchiale di Bolognano d'Arco - Domenica 18 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 18 Dicembre, ore 17:00
 ##### Sardagna - Chiesa Parrocchiale di Sardagna - Lunedì 19 Dicembre, ore 20:30
 </center>
 

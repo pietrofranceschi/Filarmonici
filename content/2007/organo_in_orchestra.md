@@ -9,7 +9,7 @@ title = "L'Organo in Orchestra: dal Barocco al '900"
 
 ##### Villazzano, Chiesa parrocchiale - Domenica 29 Aprile, ore 21:00
 ##### Romeno, Chiesa parrocchiale - Sabato 15 Dicembre, ore 21:00
-##### Bolognano d'Arco, Chiesa parrocchiale - Domenica 16 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 16 Dicembre, ore 17:00
 </center>
 
 ---

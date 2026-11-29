@@ -8,7 +8,7 @@ title = "Beethoven - Ouverture Egmont e Messa in do maggiore"
 <center>
 
 ##### Trento, Chiesa di S. Maria Maggiore - Sabato 6 Aprile, ore 20:45
-##### Bolognano d'Arco, Chiesa Parrocchiale - Domenica 7 Aprile, ore 20:45
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 7 Aprile, ore 20:45
 ##### Martignano, Chiesa Parrocchiale - Martedì 9 Aprile, ore 20:45
 </center>
 

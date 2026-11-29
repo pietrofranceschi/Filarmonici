@@ -7,7 +7,7 @@ title = "Musiche per il Natale a Bolognano"
 
 <center>
 
-##### Bolognano d'Arco, Chiesa parrocchiale - Giovedì 26 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Giovedì 26 Dicembre, ore 17:00
 </center>
 
 ---

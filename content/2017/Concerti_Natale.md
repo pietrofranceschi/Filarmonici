@@ -7,7 +7,7 @@ title = "Concerti di Natale"
 
 <center>
 
-##### Chiesa di Bolognano d'Arco - Domenica 17 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 17 Dicembre, ore 17:00
 ##### Calavino, Chiesa di Santa Maria Assunta - Venerdì 22 Dicembre, ore 20:30
 ##### Chiesa di Mori - Martedì 26 Dicembre, ore 19:00
 </center>

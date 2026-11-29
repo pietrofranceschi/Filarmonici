@@ -7,7 +7,7 @@ title = "Concerti di Natale"
 
 <center>
 
-##### Bolognano d'Arco - Domenica 16 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 16 Dicembre, ore 17:00
 ##### Lasino - Sabato 22 Dicembre, ore 20:30
 </center>
 

@@ -7,7 +7,7 @@ title = "Due passi tra i presepi"
 
 <center>
 
-##### Bolognano, Chiesa Parrocchiale - Domenica 13 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 13 Dicembre, ore 17:00
 </center>
 
 ---

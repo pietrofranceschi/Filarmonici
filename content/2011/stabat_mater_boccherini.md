@@ -7,7 +7,7 @@ title = "Stabat Mater di Boccherini"
 
 <center>
 
-##### Bolognano d'Arco, Chiesa Parrocchiale - Domenica 8 Maggio, ore 21:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Domenica 8 Maggio, ore 21:00
 ##### Feltre, Duomo - Giovedì 15 Settembre, ore 20:30
 </center>
 
