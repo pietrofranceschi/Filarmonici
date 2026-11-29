@@ -1,13 +1,14 @@
 +++
 
 date = "2026-12-19"
-title = "Concerto di Natale a Sardagna"
+title = "Concerto di Natale - Sardagna e Bolognano d'Arco"
 
 +++
 
 <center>
 
 ##### Sardagna, Chiesa Parrocchiale - Sabato 19 Dicembre, ore 20:30
+##### Bolognano d'Arco, Chiesa parrocchiale - Sabato 26 Dicembre, ore 17:00
 </center>
 
 ---
@@ -23,7 +24,7 @@ title = "Concerto di Natale a Sardagna"
 
 * **Orchestra "I Filarmonici" di Trento**
 
-In collaborazione con l'Associazione Culturale Alto Sasso e la Circoscrizione di Sardagna. Ingresso libero
+A Sardagna in collaborazione con l'Associazione Culturale Alto Sasso e la Circoscrizione di Sardagna. Ingresso libero
 
 ---
 
