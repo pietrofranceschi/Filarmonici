@@ -8,7 +8,7 @@ title = "Concerto di Natale - Sardagna e Bolognano d'Arco"
 <center>
 
 ##### Sardagna, Chiesa Parrocchiale - Sabato 19 Dicembre, ore 20:30
-##### Bolognano d'Arco, Chiesa parrocchiale - Sabato 26 Dicembre, ore 17:00
+##### Bolognano d'Arco, Chiesa dell'Addolorata - Sabato 26 Dicembre, ore 17:00
 </center>
 
 ---
