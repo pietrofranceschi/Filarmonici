@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Organico on I Filarmonici di Trento</title>
-		<link>http://localhost:1414/organico/</link>
+		<link>https://www.filarmonicitrento.it/organico/</link>
 		<description>Recent content in Organico on I Filarmonici di Trento</description>
 		<generator>Hugo</generator>
 		<language>it</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1414/organico/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.filarmonicitrento.it/organico/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Organico</title>
-				<link>http://localhost:1414/organico/organico/</link>
+				<link>https://www.filarmonicitrento.it/organico/organico/</link>
 				<pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1414/organico/organico/</guid>
+				<guid>https://www.filarmonicitrento.it/organico/organico/</guid>
 				<description>&lt;p&gt;&lt;strong&gt;Violini I&lt;/strong&gt;: Gianni Romagnoli (spalla), Paolo Segatta, Luisa Giarrizzo, Rita Festi, Emma Robol, Lisa Folcato, Francesca Chemolli&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Violini II&lt;/strong&gt;: Anna Nicolodi (spalla), Elisabetta Stocco, Alessandra Fruet, Giovanna Ferrari, Elisa Libardi, Elisabetta Toller, Massimiliano Colombo, Wolfgang Irler, Giuseppe De Nisi, Roberta Corradi&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Viole&lt;/strong&gt;: Chizuru Deguchi, Isabella Corbolini, Linda Ceschi, Giulia Corte, Alessandro Gaddo&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Violoncelli&lt;/strong&gt;: Silvano Zanoni (spalla), Sara Coser, Osvaldo Demozzi, Elena Chini&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Contrabbassi&lt;/strong&gt;: Alberto Pedrotti, Michele Tovazzi&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Flauti&lt;/strong&gt;: Salvatore Lucci, Francesca Patuzzi&lt;/p&gt;</description>
 			</item>
 	</channel>

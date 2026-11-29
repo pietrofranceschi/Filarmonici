@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>2023 on I Filarmonici di Trento</title>
-		<link>http://localhost:1414/2023/</link>
+		<link>https://www.filarmonicitrento.it/2023/</link>
 		<description>Recent content in 2023 on I Filarmonici di Trento</description>
 		<generator>Hugo</generator>
 		<language>it</language>
@@ -12,33 +12,33 @@
 		
 			<lastBuildDate>Tue, 26 Dec 2023 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1414/2023/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.filarmonicitrento.it/2023/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Concerto tra Natale e Capodanno a Bolognano</title>
-				<link>http://localhost:1414/2023/natale_bolognano/</link>
+				<link>https://www.filarmonicitrento.it/2023/natale_bolognano/</link>
 				<pubDate>Tue, 26 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1414/2023/natale_bolognano/</guid>
+				<guid>https://www.filarmonicitrento.it/2023/natale_bolognano/</guid>
 				<description>&lt;center&gt;&#xA;&lt;h5 id=&#34;bolognano-darco-chiesa-delladdolorata---martedì-26-dicembre-ore-1700&#34;&gt;Bolognano d&amp;rsquo;Arco, Chiesa dell&amp;rsquo;Addolorata - Martedì 26 Dicembre, ore 17:00&lt;/h5&gt;&#xA;&lt;/center&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;Programma&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;E. Grieg&lt;/em&gt; - Suite del Peer Gynt (selezione dalle 2 Suites)&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;A. Catalani&lt;/em&gt; - &amp;ldquo;Ebben? Ne andrò lontana&amp;rdquo; da &amp;ldquo;La Wally&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;V. Bellini&lt;/em&gt; - &amp;ldquo;Casta diva&amp;rdquo; da &amp;ldquo;Norma&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;P. Mascagni&lt;/em&gt; - Intermezzo da &amp;ldquo;Cavalleria Rusticana&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;G. Puccini&lt;/em&gt; - Valzer di Musetta da &amp;ldquo;La Bohème&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;G. Puccini&lt;/em&gt; - &amp;ldquo;O mio babbino caro&amp;rdquo; da &amp;ldquo;Gianni Schicchi&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;White Christmas (solo orchestra), God rest ye merry gentlemen, Stille Nacht, Holy Night (tradizionali natalizi)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orchestra &amp;ldquo;I Filarmonici&amp;rdquo; di Trento&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Organizzato dal Comune di Arco, con il sostegno della Cassa Rurale Alto Garda&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Omaggio a Maria Callas - Concerto lirico</title>
-				<link>http://localhost:1414/2023/callas/</link>
+				<link>https://www.filarmonicitrento.it/2023/callas/</link>
 				<pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1414/2023/callas/</guid>
-				<description>&lt;center&gt;&#xA;&lt;h5 id=&#34;trento-teatro-di-villazzano---venerdì-1-dicembre-ore-2030&#34;&gt;Trento, Teatro di Villazzano - Venerdì 1 Dicembre, ore 20:30&lt;/h5&gt;&#xA;&lt;/center&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;Concerto lirico nel centenario della nascita di Maria Callas&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;La musica che aiuta la nostra comunità&amp;rdquo;: serata a ingresso libero, a sostegno di tre progetti&#xA;del territorio (Vivo.con, Natale geniale, Imparare ad imparare)&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orchestra &amp;ldquo;I Filarmonici&amp;rdquo; di Trento&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gruppo lirico &amp;ldquo;Voci all&amp;rsquo;Opera&amp;rdquo;&lt;/strong&gt;, diretto da Sabrina Modena&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Narrazioni: Stefano Detassis&lt;/li&gt;&#xA;&lt;li&gt;Testi: Maura Pettorruso&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Maestro concertatore: &lt;em&gt;Alessandro Arnoldo&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;center&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;http://localhost:1414/images/callas_villazzano_2023.jpg&#34; width=&#34;500px&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;/center&gt;</description>
+				<guid>https://www.filarmonicitrento.it/2023/callas/</guid>
+				<description>&lt;center&gt;&#xA;&lt;h5 id=&#34;trento-teatro-di-villazzano---venerdì-1-dicembre-ore-2030&#34;&gt;Trento, Teatro di Villazzano - Venerdì 1 Dicembre, ore 20:30&lt;/h5&gt;&#xA;&lt;/center&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;Concerto lirico nel centenario della nascita di Maria Callas&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;La musica che aiuta la nostra comunità&amp;rdquo;: serata a ingresso libero, a sostegno di tre progetti&#xA;del territorio (Vivo.con, Natale geniale, Imparare ad imparare)&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orchestra &amp;ldquo;I Filarmonici&amp;rdquo; di Trento&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gruppo lirico &amp;ldquo;Voci all&amp;rsquo;Opera&amp;rdquo;&lt;/strong&gt;, diretto da Sabrina Modena&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Narrazioni: Stefano Detassis&lt;/li&gt;&#xA;&lt;li&gt;Testi: Maura Pettorruso&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Maestro concertatore: &lt;em&gt;Alessandro Arnoldo&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;center&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://www.filarmonicitrento.it/images/callas_villazzano_2023.jpg&#34; width=&#34;500px&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;/center&gt;</description>
 			</item>
 			<item>
 				<title>52° Festival Regionale di Musica Sacra - Sorella musica</title>
-				<link>http://localhost:1414/2023/musica_sacra/</link>
+				<link>https://www.filarmonicitrento.it/2023/musica_sacra/</link>
 				<pubDate>Fri, 16 Jun 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1414/2023/musica_sacra/</guid>
+				<guid>https://www.filarmonicitrento.it/2023/musica_sacra/</guid>
 				<description>&lt;center&gt;&#xA;&lt;h5 id=&#34;rovereto-chiesa-di-s-maria-del-carmine---venerdì-16-giugno-ore-2030&#34;&gt;Rovereto, Chiesa di S. Maria del Carmine - Venerdì 16 Giugno, ore 20:30&lt;/h5&gt;&#xA;&lt;h5 id=&#34;trento-chiesa-di-san-francesco-saverio---sabato-17-giugno-ore-2030&#34;&gt;Trento, Chiesa di San Francesco Saverio - Sabato 17 Giugno, ore 20:30&lt;/h5&gt;&#xA;&lt;h5 id=&#34;san-pietro-al-po-cremona-chiesa-di-san-giorgio---sabato-11-novembre-ore-1600&#34;&gt;San Pietro al Po (Cremona), Chiesa di San Giorgio - Sabato 11 Novembre, ore 16:00&lt;/h5&gt;&#xA;&lt;h5 id=&#34;pordenone-duomo-concattedrale-di-san-marco---domenica-17-dicembre-ore-1530&#34;&gt;Pordenone, Duomo Concattedrale di San Marco - Domenica 17 Dicembre, ore 15:30&lt;/h5&gt;&#xA;&lt;/center&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&amp;ldquo;Sorella musica: sensibilità francescana per la custodia del creato&amp;rdquo;, per l&#39;800° anniversario della regola francescana.&#xA;A Cremona per la festa patronale di Sant&amp;rsquo;Omobono; a Pordenone, con il titolo &amp;ldquo;Altissimo, onnipotente, bon Signore&amp;rdquo;,&#xA;nel Festival Internazionale di Musica Sacra (musiche di Eccher, Schubert, Tonetti)&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>W.A. Mozart - Don Giovanni in forma di concerto</title>
-				<link>http://localhost:1414/2023/don_giovanni/</link>
+				<link>https://www.filarmonicitrento.it/2023/don_giovanni/</link>
 				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1414/2023/don_giovanni/</guid>
+				<guid>https://www.filarmonicitrento.it/2023/don_giovanni/</guid>
 				<description>&lt;center&gt;&#xA;&lt;h5 id=&#34;trento-teatro-di-villazzano---domenica-5-febbraio-ore-1730&#34;&gt;Trento, Teatro di Villazzano - Domenica 5 Febbraio, ore 17:30&lt;/h5&gt;&#xA;&lt;h5 id=&#34;cervarese-santa-croce-pd-arena-di-montemerlo---sabato-6-maggio-ore-2045&#34;&gt;Cervarese Santa Croce (PD), Arena di Montemerlo - Sabato 6 Maggio, ore 20:45&lt;/h5&gt;&#xA;&lt;/center&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;Programma&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;W.A. Mozart&lt;/em&gt; - Don Giovanni, selezione in forma di concerto: Ouverture; Notte e giorno faticar; Ah, chi mi dice mai; Madamina, il catalogo è questo; Giovinette che fate all&amp;rsquo;amore; Ho capito, signor sì!; Là ci darem la mano; Or sai chi l&amp;rsquo;onore; Batti, batti o bel Masetto; Finale Atto I; Deh, vieni alla finestra; Vedrai, carino; Mi tradì quell&amp;rsquo;alma ingrata; O statua gentilissima; Finale dell&amp;rsquo;opera&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Orchestra &amp;ldquo;I Filarmonici&amp;rdquo; di Trento&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;Villazzano, 5 Febbraio&lt;/strong&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
